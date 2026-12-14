@@ -1,3 +1,4 @@
+import { Badge } from "./Purchase";
 import { Suspense } from "react";
 import { SearchBar } from "./Search";
 import Link from "next/link";
@@ -18,6 +19,7 @@ export function Header() {
         >
           <ShoppingCart size={19} />
           Cart
+          <Badge />
         </Link>
         <CircleUserRound size={30} aria-hidden />
       </div>

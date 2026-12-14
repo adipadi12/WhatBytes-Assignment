@@ -1,3 +1,4 @@
+import { Purchase } from "./Purchase";
 import Link from "next/link";
 import type { Product } from "@/types/product";
 import { money } from "@/lib/currency";
@@ -22,6 +23,7 @@ export function ProductGrid({ items }: { items: Product[] }) {
           <p className="mb-2 mt-1 text-xl font-semibold">
             {money(product.price)}
           </p>
+          <Purchase product={product} />
         </article>
       ))}
     </div>

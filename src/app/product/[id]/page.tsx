@@ -1,3 +1,4 @@
+import { Purchase } from "@/components/Purchase";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Star } from "lucide-react";
@@ -57,6 +58,7 @@ export default async function Details(props: Props) {
           <p className="font-semibold">
             {stock ? stock + " in stock" : "Sold out"}
           </p>
+          <Purchase product={product} detail />
         </div>
       </article>
     </>
