@@ -1,4 +1,5 @@
 "use client";
+import Form from "next/form";
 import { Search } from "lucide-react";
 import { usePathname, useSearchParams } from "next/navigation";
 import { useEffect, useRef } from "react";
@@ -12,13 +13,13 @@ export function SearchBar() {
     if (input.current) input.current.value = value;
   }, [value, path]);
   return (
-    <form
+    <Form
       action="/"
       role="search"
       onSubmit={(event) => {
         if (path === "/") event.preventDefault();
       }}
-      className="order-last flex w-full items-center gap-3 rounded-lg border border-blue-300 px-4 py-3 md:order-none md:w-[46%]"
+      className="order-last flex w-full items-center gap-3 rounded-lg border border-blue-300 px-4 py-3 md:order-none md:w-[44%]"
     >
       <Search size={20} />
       <input
@@ -33,6 +34,6 @@ export function SearchBar() {
           if (path === "/") updateFilters({ search: e.target.value }, true);
         }}
       />
-    </form>
+    </Form>
   );
 }

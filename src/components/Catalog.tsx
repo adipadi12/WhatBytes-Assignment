@@ -31,7 +31,7 @@ function Choices({
           <label key={value} className="flex cursor-pointer items-center gap-3">
             <input
               type="checkbox"
-              className="size-4 appearance-none rounded-full border border-current checked:border-[5px]"
+              className="size-4 appearance-none rounded-full border border-current checked:border-[3px] "
               checked={checked}
               onChange={() =>
                 updateFilters({ [field]: next.join(",").toLowerCase() })
@@ -105,7 +105,7 @@ export function Catalog() {
             <Choices field="category" selected={filters.category} />
             <Price {...filters} />
           </div>
-          <div className="panel lg:p-7">
+          <div className="panel lg:p-7 [&_input:checked]:border-brand">
             <Choices field="brand" selected={filters.brand} />
             <button
               className="mt-5 font-semibold text-brand hover:underline"

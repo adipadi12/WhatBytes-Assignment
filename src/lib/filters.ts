@@ -1,7 +1,12 @@
 import type { Product } from "../types/product";
 export const limit = 1000;
 export function options(items: Product[], field: "category" | "brand") {
-  return [...new Set(items.map((p) => p[field]))];
+  const values = [...new Set(items.map((p) => p[field]))];
+  return field === "category"
+    ? values.sort(
+        (a, b) => Number(b === "Electronics") - Number(a === "Electronics"),
+      )
+    : values.sort();
 }
 export function readFilters(
   params: Pick<URLSearchParams, "get">,

@@ -15,7 +15,7 @@ export function Header() {
         </Suspense>
         <Link
           href="/cart"
-          className="flex items-center gap-2 rounded-lg bg-navy px-4 py-3 font-semibold hover:bg-slate-950 md:px-6"
+          className="flex items-center gap-2 rounded-lg bg-navy md:ml-auto px-4 py-3 font-semibold hover:bg-slate-950 md:px-6"
         >
           <ShoppingCart size={19} />
           Cart
