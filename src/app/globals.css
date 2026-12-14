@@ -1,1 +1,48 @@
 @import "tailwindcss";
+@theme {
+  --color-brand: #1159a5;
+  --color-navy: #002f5d;
+  --color-ink: #0c294f;
+}
+@layer base {
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f7f9fc;
+    color: #101828;
+  }
+  h1 {
+    font-size: clamp(1.6rem, 2.4vw, 2.125rem);
+    line-height: 1.2;
+    font-weight: 700;
+    color: var(--color-ink);
+    letter-spacing: -0.03em;
+  }
+  h2,
+  legend {
+    font-weight: 600;
+  }
+  button:enabled,
+  input[type="checkbox"],
+  input[type="range"] {
+    cursor: pointer;
+  }
+  button:disabled {
+    opacity: 0.65;
+    cursor: default;
+  }
+  :focus-visible {
+    outline: 3px solid #ec9411;
+    outline-offset: 3px;
+  }
+}
+@layer components {
+  .wrap {
+    @apply mx-auto w-[92%] max-w-[1240px];
+  }
+  .btn {
+    @apply inline-flex items-center justify-center rounded-lg bg-[#0563bd] px-4 py-2.5 font-medium text-white enabled:hover:bg-brand active:bg-navy;
+  }
+  .panel {
+    @apply rounded-lg bg-white p-5;
+  }
+}

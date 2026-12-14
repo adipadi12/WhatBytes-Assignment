@@ -1,3 +1,3 @@
 export default function Home() {
-  return <main>Products</main>;
+  return <h1>Products</h1>;
 }
