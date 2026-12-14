@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint src"
+    "lint": "eslint src",
+    "test": "tsc -p tsconfig.test.json && node src/tests/shop.test.mjs"
   },
   "dependencies": {
     "lucide-react": "^1.91.0",

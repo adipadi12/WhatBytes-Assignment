@@ -1,0 +1,17 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "incremental": false,
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "rewriteRelativeImportExtensions": true,
+    "rootDir": "src",
+    "outDir": ".test-build"
+  },
+  "include": [
+    "src/lib/filters.ts",
+    "src/stores/cartStore.ts",
+    "src/data/products.ts"
+  ]
+}
