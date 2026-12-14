@@ -46,3 +46,27 @@
     @apply rounded-lg bg-white p-5;
   }
 }
+.range {
+  position: absolute;
+  width: 100%;
+  appearance: none;
+  background: transparent;
+  pointer-events: none;
+}
+.range::-webkit-slider-thumb {
+  appearance: none;
+  width: 17px;
+  height: 17px;
+  background: white;
+  border-radius: 50%;
+  pointer-events: auto;
+  cursor: grab;
+}
+.range::-moz-range-thumb {
+  width: 17px;
+  height: 17px;
+  background: white;
+  border-radius: 50%;
+  pointer-events: auto;
+  cursor: grab;
+}

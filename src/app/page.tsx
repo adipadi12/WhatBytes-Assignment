@@ -1,10 +1,9 @@
-import { products } from "@/data/products";
-import { ProductGrid } from "@/components/ProductGrid";
+import { Suspense } from "react";
+import { Catalog } from "@/components/Catalog";
 export default function Home() {
   return (
-    <>
-      <h1 className="mb-5">Product Listing</h1>
-      <ProductGrid items={products} />
-    </>
+    <Suspense fallback={<h1>Product Listing</h1>}>
+      <Catalog />
+    </Suspense>
   );
 }
