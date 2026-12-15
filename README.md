@@ -2,7 +2,7 @@
 
 Frontend hiring assignment built with Next.js App Router, strict TypeScript, Tailwind CSS, Zustand, Lucide React and Next Image.
 
-**Live deployment** — Pending. Replace this line with the production URL after deploying.
+**Live deployment** — [WhatBytes storefront](https://whatbytesstore.vercel.app/)
 
 ![Desktop product listing](docs/desktop.png)
 
@@ -44,10 +44,4 @@ Open [localhost on port 3000](http://localhost:3000).
 
 The layout follows the supplied screenshots. The second filter block offers brand selection. The expanded product view has its own route. The profile icon is decorative and social icons link to platform homepages. Checkout displays a demo message. Inventory is static and cart data stays in the current browser.
 
-## Deploy with Vercel
-
-1. From the completed local workspace, run `git push -u origin main` to publish the commits to GitHub.
-2. In Vercel, choose **Add New → Project** and import **adipadi12/WhatBytes-Assignment**.
-3. Select the repository root and Next.js preset. Keep the default install, build and output settings. Leave environment variables empty.
-4. Choose **Deploy**. Open the production URL, refresh a filtered listing, visit `/product/1` and verify that an item added to `/cart` survives refresh.
-5. Replace the pending deployment line above with the verified URL and commit the update.
+## Snippets

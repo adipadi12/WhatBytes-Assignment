@@ -6,6 +6,7 @@ import { products } from "@/data/products";
 import { filterProducts, readFilters, limit, options } from "@/lib/filters";
 import { updateFilters } from "@/lib/navigation";
 import { ProductGrid } from "./ProductGrid";
+import styles from "./ProductGrid.module.css";
 const clear = () =>
   updateFilters({ category: "", brand: "", price: "", search: "" });
 function Choices({
@@ -85,7 +86,7 @@ export function Catalog() {
   const results = filterProducts(products, filters);
   const [open, toggle] = useState(false);
   return (
-    <div className="grid items-start gap-6 md:grid-cols-[27%_1fr] lg:gap-9">
+    <div className={`${styles.catalog} grid items-start gap-6 md:grid-cols-[max(10rem,27%)_1fr] lg:gap-9`}>
       <aside>
         <button
           className="btn w-full gap-2 md:hidden"

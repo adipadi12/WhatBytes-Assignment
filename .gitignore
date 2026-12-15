@@ -6,3 +6,5 @@ node_modules/
 next-env.d.ts
 *.log
 .test-build/
+.vercel
+AGENTS.md

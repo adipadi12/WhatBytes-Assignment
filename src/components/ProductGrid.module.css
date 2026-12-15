@@ -1,0 +1,32 @@
+.summary {
+  display: none;
+}
+
+@media (hover: hover) and (min-width: 40rem) {
+  .catalog {
+    --preview-width: 14rem;
+    /* Use the existing page margin first, reserving only the missing space. */
+    --page-margin: calc((100vw - 100%) / 2);
+    margin-right: max(0px, calc(var(--preview-width) + 2.5rem - var(--page-margin)));
+  }
+
+  .grid {
+    grid-template-columns: repeat(auto-fill, minmax(max(11rem, 30%), 1fr));
+  }
+
+  .card:hover,
+  .grid:not(:has(.card:hover)) .card:has(:focus-visible) {
+    box-shadow: 0 0 0 2px var(--color-brand);
+
+    .summary {
+      display: block;
+      position: fixed;
+      top: 50%;
+      transform: translateY(-50%);
+      right: max(1rem, calc((100vw - 1240px) / 2 - var(--preview-width) - 1rem));
+      width: var(--preview-width);
+      max-height: 95vh;
+      overflow: auto;
+    }
+  }
+}
