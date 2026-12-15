@@ -45,3 +45,6 @@ Open [localhost on port 3000](http://localhost:3000).
 The layout follows the supplied screenshots. The second filter block offers brand selection. The expanded product view has its own route. The profile icon is decorative and social icons link to platform homepages. Checkout displays a demo message. Inventory is static and cart data stays in the current browser.
 
 ## Snippets
+<img width="1898" height="945" alt="Screenshot_20261215_235758" src="https://github.com/user-attachments/assets/ff0e0acd-6f24-45ae-a336-d39e7bd69432" />
+<img width="1913" height="963" alt="Screenshot_20261215_235651" src="https://github.com/user-attachments/assets/04afc68e-3fe7-4362-bf4d-777228c6278b" />
+<img width="1899" height="952" alt="Screenshot_20261215_235625" src="https://github.com/user-attachments/assets/f5623161-aceb-4a7a-8dab-678c57540261" />
